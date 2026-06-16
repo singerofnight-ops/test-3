@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Секреты связного письма</title>
+</head>
+<body>
+<div class="alenkina-test-container">
+    <style>
+        .alenkina-test-container {
+            font-family: 'Montserrat', 'Helvetica', sans-serif;
+            max-width: 750px;
+            margin: 0 auto;
+            background-color: #fdfaf6;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            color: #4a4a4a;
+        }
+        .alenkina-test-container h2 {
+            text-align: center;
+            color: #7d9e9c;
+            margin-bottom: 30px;
+            font-size: 26px;
+        }
+        .question-block {
+            background-color: #ffffff;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border: 2px dashed #e8dcd8;
+            transition: all 0.3s ease;
+        }
+        .question-block:hover {
+            border-color: #7d9e9c;
+        }
+        .question-text {
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+        .answer-btn {
+            display: block;
+            width: 100%;
+            text-align: left;
+            background-color: #f4f0ec;
+            border: 1px solid transparent;
+            padding: 14px 18px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 14px;
+            line-height: 1.4;
+            transition: all 0.2s ease;
+            color: #4a4a4a;
+        }
+        .answer-btn:hover {
+            background-color: #e5dfd9;
+        }
+        .answer-btn:disabled {
+            cursor: default;
+        }
+        .feedback {
+            display: none;
+            margin-top: 15px;
+            padding: 18px;
+            border-radius: 12px;
+            font-size: 14px;
+            line-height: 1.5;
+            background-color: #eef5f4;
+            border-left: 5px solid #7d9e9c;
+        }
+    </style>
+
+    <h2>Интерактивный тест: Связное письмо и автоматизация</h2>
+
+    <!-- Вопрос 1 -->
+    <div class="question-block">
+        <div class="question-text">1. Какой инструмент используется для формирования у ребенка телесного ощущения границ строки при переходе от клетки к линиям?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Для формирования телесного ощущения границ строки используется чековая лента[cite: 4]. Края бумажной ленты физически ограничивают букву сверху и снизу[cite: 4].')">А) Стандартная школьная тетрадь (4 мм).</button>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'Для формирования телесного ощущения границ строки используется чековая лента[cite: 4]. Края бумажной ленты физически ограничивают букву сверху и снизу[cite: 4].')">Б) Чековая лента.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Для формирования телесного ощущения границ строки используется чековая лента[cite: 4]. Края бумажной ленты физически ограничивают букву сверху и снизу[cite: 4].')">В) Маркерный планшет формата А4.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <!-- Вопрос 2 -->
+    <div class="question-block">
+        <div class="question-text">2. Чем грозит преждевременный переход к стандартной школьной строке (4 мм)?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'Преждевременный переход ведет к мельчению, мышечному спазму и искажению почерка[cite: 4].')">А) Это ведет к мельчению, мышечному спазму и искажению почерка.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Преждевременный переход ведет к мельчению, мышечному спазму и искажению почерка[cite: 4].')">Б) Ребенок начнет писать слишком быстро и неаккуратно.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Преждевременный переход ведет к мельчению, мышечному спазму и искажению почерка[cite: 4].')">В) Ничем, дети быстро адаптируются к любому размеру строки.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <!-- Вопрос 3 -->
+    <div class="question-block">
+        <div class="question-text">3. Какое утверждение о связном письме является верным?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Связное письмо НЕ безотрывное письмо[cite: 4]. Насильственное безотрывное письмо приводит к спешке, искажению формы и дрожанию руки[cite: 4].')">А) Связное письмо — это синоним безотрывного письма.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'Связное письмо НЕ безотрывное письмо[cite: 4]. Ребенку (особенно билингву) жизненно необходимы микро-остановки для планирования следующего движения[cite: 4].')">Б) Связное письмо НЕ является безотрывным; ребенку жизненно необходимы микро-остановки для планирования следующего движения.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Связное письмо НЕ безотрывное письмо[cite: 4]. Насильственное безотрывное письмо приводит к спешке, искажению формы и дрожанию руки[cite: 4].')">В) При связном письме категорически запрещено отрывать ручку от бумаги до конца написания слова.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <!-- Вопрос 4 -->
+    <div class="question-block">
+        <div class="question-text">4. Как наиболее эффективно отрабатывать соединения букв?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'Написание отдельных буквосочетаний нецелесообразно[cite: 4]. Намного эффективнее отрабатывать соединения в процессе написания целых, желательно незнакомых, слов[cite: 4].')">А) В процессе написания целых, желательно незнакомых, слов.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Написание отдельных буквосочетаний нецелесообразно[cite: 4]. Намного эффективнее отрабатывать соединения в процессе написания целых, желательно незнакомых, слов[cite: 4].')">Б) Путем многократного прописывания изолированных буквосочетаний (например, «ау», «ои»).</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Написание отдельных буквосочетаний нецелесообразно[cite: 4]. Намного эффективнее отрабатывать соединения в процессе написания целых, желательно незнакомых, слов[cite: 4].')">В) Через механическую обводку соединений по пунктирным линиям.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <!-- Вопрос 5 -->
+    <div class="question-block">
+        <div class="question-text">5. Какой инструмент используется для отработки заглавных букв сразу после письма карандашом в крупной разлиновке (20 мм)?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Алгоритм работы с заглавными буквами включает письмо в крупной разлиновке (20 мм) карандашом, после чего идет отработка брашпеном[cite: 4].')">А) Шариковая ручка.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Алгоритм работы с заглавными буквами включает письмо в крупной разлиновке (20 мм) карандашом, после чего идет отработка брашпеном[cite: 4].')">Б) Фломастер-маркер.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'Алгоритм работы с заглавными буквами включает письмо в крупной разлиновке (20 мм) карандашом, после чего идет отработка брашпеном[cite: 4].')">В) Брашпен.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <!-- Вопрос 6 -->
+    <div class="question-block">
+        <div class="question-text">6. Какова главная цель этапа автоматизации письма?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'Главная цель этапа автоматизации — перевод моторной техники «на подкорку»[cite: 4]. Писать следует немного, но регулярно, делая акцент на осознанности движений[cite: 4].')">А) Перевод моторной техники «на подкорку» с акцентом на осознанность движений.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Главная цель этапа автоматизации — перевод моторной техники «на подкорку»[cite: 4]. Писать следует немного, но регулярно, делая акцент на осознанности движений[cite: 4].')">Б) Достижение максимальной скорости письма, как у взрослых.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'Главная цель этапа автоматизации — перевод моторной техники «на подкорку»[cite: 4]. Писать следует немного, но регулярно, делая акцент на осознанности движений[cite: 4].')">В) Переход к написанию длинных текстов и сочинений.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <!-- Вопрос 7 -->
+    <div class="question-block">
+        <div class="question-text">7. Какую функцию выполняет игра в незнакомые слова («Ерундопель») на этапе автоматизации?</div>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'При написании редких слов мозг не опирается на привычный шаблон, включается удвоенное внимание, а также попутно расширяется словарный запас билингва[cite: 4].')">А) Она помогает ребенку быстрее выучить алфавит.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, true, 'При написании редких слов мозг не опирается на привычный шаблон, включается удвоенное внимание, а также попутно расширяется словарный запас билингва[cite: 4].')">Б) Мозг не опирается на привычный шаблон, включается удвоенное внимание, попутно расширяется словарный запас.</button>
+        <button class="answer-btn" onclick="checkAnswer(this, false, 'При написании редких слов мозг не опирается на привычный шаблон, включается удвоенное внимание, а также попутно расширяется словарный запас билингва[cite: 4].')">В) Она тренирует навык безотрывного письма длинных буквосочетаний.</button>
+        <div class="feedback"></div>
+    </div>
+
+    <script>
+        function checkAnswer(btn, isCorrect, explanation) {
+            let block = btn.parentElement;
+            let buttons = block.querySelectorAll('.answer-btn');
+            
+            // Отключаем все кнопки после ответа
+            buttons.forEach(b => {
+                b.disabled = true;
+                b.style.opacity = '0.5';
+                b.style.cursor = 'default';
+            });
+            
+            // Подсвечиваем выбранный ответ
+            btn.style.opacity = '1';
+            if (isCorrect) {
+                btn.style.backgroundColor = '#e2f0e0'; // Светло-зеленый
+                btn.style.borderColor = '#9bc59d';
+                btn.style.color = '#2d5a27';
+            } else {
+                btn.style.backgroundColor = '#fae3e1'; // Светло-розовый
+                btn.style.borderColor = '#e8a5a2';
+                btn.style.color = '#8a332f';
+            }
+
+            // Показываем пояснение
+            let feedback = block.querySelector('.feedback');
+            feedback.innerHTML = (isCorrect ? "<span style='color:#417a3e;font-weight:700;font-size:15px;'>✅ Совершенно верно!</span><br><br>" : "<span style='color:#c2504b;font-weight:700;font-size:15px;'>❌ Давайте закрепим правило.</span><br><br>") + explanation;
+            feedback.style.display = "block";
+            
+            // Плавное появление обратной связи
+            feedback.animate([
+                { opacity: 0, transform: 'translateY(-10px)' },
+                { opacity: 1, transform: 'translateY(0)' }
+            ], {
+                duration: 300,
+                fill: 'forwards'
+            });
+        }
+    </script>
+</div>
+</body>
+</html>
